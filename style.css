@@ -1,0 +1,197 @@
+@charset "utf-8";
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family:"Helvetica Neue", "Arial", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
+  font-size: .9rem;
+  line-height: 1.7;
+}
+
+img{
+  width: 100%;
+  height: auto;
+}
+
+li{
+  list-style: none;
+}
+
+a{
+  text-decoration: none;
+  color: white;
+}
+
+.container{
+  max-width: 1000px;
+  padding: 0 16px;
+}
+
+.back-visual{
+  width: 100%;
+  height: 260px;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  background-size: auto 100%;
+
+  h2{
+    font-size: 4em;
+    font-weight: 600;
+    color: white;
+    position: absolute;
+    top: 25%;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    text-align: center;
+    filter: drop-shadow(0px 0px 5px  rgba(255, 255, 255, .7));
+  }
+}
+
+h3{
+  display: inline-block;
+  font-size: 2rem;
+  padding-bottom: 4px;
+  font-weight: 600;
+  border-bottom: solid 4px #E03131;
+  margin-bottom: 62px;
+}
+
+/* ヘッダー部分 */
+.mainvisual{
+  width: 100%;
+  min-height: 100vh;
+  background-image: url(img/Mask\ group.png);
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  padding: 15px 40px;
+  position: relative;
+  margin-bottom: 16px;
+}
+
+nav ul{
+  display: flex;
+  justify-content: end;
+  gap: 20px;
+
+  li{
+    font-size: .8rem;
+    font-weight: 600;
+    
+  }
+  a{
+    transition: all 0.3s;
+    filter: drop-shadow(1px 1px 1px rgba(0,0,0,0.9));
+  }
+
+  a:hover{
+    color: red;
+  }
+}
+
+.shop-name{
+  width: 380px;
+  font-size: 2rem;
+  position: absolute;
+  top: 45%;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+}
+
+/* メニュー部分 */
+
+.menu-vi{
+    background-image: url(img/Mask\ group2.png);
+}
+
+.book{
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  margin: 60px auto;
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  min-height: 500px;
+  height: auto;
+}
+
+.page1{
+  border-right: solid 1px black;
+  height: auto;
+}
+
+.page1, .page2{
+  width: 50%;
+  padding: 16px 32px;
+  text-align: center;
+  
+
+  dl{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+  }
+
+  dt{
+    width: 85%;
+    margin-bottom: 8px;
+    text-align: left;
+    display: flex;
+    flex-grow: 1;
+    border-bottom: 1px dotted black;;
+  }
+  dd{
+    width: 15%;
+    margin-bottom: 16px;
+    text-align: right;
+  }
+}
+
+.food{
+  margin-bottom: 44px;
+}
+/* アバウト部分 */
+.about-vi{
+  background-image: url(img/Mask\ group3.png);
+}
+
+.about-coffee{
+  text-align: center;
+  margin-top: 62px;
+}
+.a-text{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin: 0 auto;
+  max-width: 800px;
+
+  p{
+    font-size: small;
+    letter-spacing: 0.005em;
+  }
+}
+
+/* ロケーション部分 */
+.location-vi{
+  background-image: url(img/Mask\ group4.png);
+}
+
+.our-store{
+  text-align: center;
+  margin-top: 62px;
+}
+
+iframe{
+  display: block;
+  margin: 0 auto;
+}
