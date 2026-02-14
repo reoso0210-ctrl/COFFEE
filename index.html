@@ -12,15 +12,15 @@
   <header class="mainvisual">
     <nav>
       <ul>
-        <li><a href="#">MENU</a></li>
-        <li><a href="#">ABOUT</a></li>
-        <li><a href="#">LOCATION</a></li>
+        <li><a href="#menu">MENU</a></li>
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#location">LOCATION</a></li>
       </ul>
     </nav>
     <h1 class="shop-name"><img src="img/logo 1.svg" alt="店名"></h1>
   </header>
   <main>
-    <section class="menu">
+    <section class="menu" id="menu">
       <div class="menu-vi back-visual">
         <h2>MENU</h2>
       </div>
@@ -72,7 +72,7 @@
         </div>
       </div>
     </section>
-    <section class="about">
+    <section class="about" id="about">
       <div class="about-vi back-visual">
         <h2>ABOUT</h2>
       </div>
@@ -93,19 +93,34 @@
           テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト
         </p>
       </div>
-      <button>Read More</button>
+      <div class="RM">
+      <a href="#" class="read-more"><span>Read More</span></a></div>
     </section>
-    <section>
+    <section id="location">
       <div class="location-vi back-visual">
         <h2>LOCATION</h2>
       </div>
       <div class="our-store">
         <h3>OUR STORE</h3>
       </div>
-      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6484.662229316876!2d139.70183147657514!3d35.64421290888496!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188b40ba660b1b%3A0x8858088b6942f55f!2z44CSMTUwLTAwMjIg5p2x5Lqs6YO95riL6LC35Yy65oG15q-U5a-_5Y2X!5e0!3m2!1sja!2sjp!4v1770806660407!5m2!1sja!2sjp" width="750" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <div class="container map">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6484.662229316876!2d139.70183147657514!3d35.64421290888496!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188b40ba660b1b%3A0x8858088b6942f55f!2z44CSMTUwLTAwMjIg5p2x5Lqs6YO95riL6LC35Yy65oG15q-U5a-_5Y2X!5e0!3m2!1sja!2sjp!4v1770806660407!5m2!1sja!2sjp"
+        width="1000" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <div class="location-info">
+
+        <p>X-XX-XX, Ebisuminami, Shibuya-ku, Tokyo 150-0022 <br>東京都渋谷区恵比寿南X-XX-XX</p>
+
+        <p>Open 7 days a week<br>9:00am to 10:00pm</p>
+
+        <p>Tel:XX-XXXX-XXXX</p></div>
+
     </section>
   </main>
-  <footer></footer>
+  <footer>
+    <small>©COFFEE</small>
+  </footer>
 
   <script src="main.js"></script>
 </body>
